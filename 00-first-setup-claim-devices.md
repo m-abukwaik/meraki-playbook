@@ -22,7 +22,7 @@ ISP ──► MX (Internet port) ──► MS switch ──► MR access points 
 
 ## Step 1: Create the organization (first time only)
 1. Go to **dashboard.meraki.com** → **Create an account**.
-2. Enter the organization name (e.g. `CompanyA`) and the first network name.
+2. Enter the organization name (e.g. `<Your Company>`) and the first network name (e.g. `<Your Site>`).
 
 ## Step 2: Claim the devices
 1. **Organization → Inventory → Claim**.
