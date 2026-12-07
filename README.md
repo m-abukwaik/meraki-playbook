@@ -19,6 +19,7 @@ Each guide is standalone: from zero to working, with no dependence on any other 
 | 10 | [Traffic Shaping](10-traffic-shaping.md) | Intermediate |
 | 11 | [Port Forwarding](11-port-forwarding.md) | Intermediate |
 | 12 | [Client VPN with Cisco Secure Client](12-client-vpn-cisco-secure-client.md) | Advanced |
+| 13 | [Air Marshal: Rogue AP from a Windows Hotspot](13-air-marshal-rogue-ap-windows-hotspot.md) | Intermediate |
 
 ## Author
 **Mohammed ABUKWAIK**: IT Infrastructure & Operations Manager
